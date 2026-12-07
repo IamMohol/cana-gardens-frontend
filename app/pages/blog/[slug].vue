@@ -75,7 +75,7 @@ const fallbackPosts: Record<string, any> = {
   'mothers-day-celebration-at-paradise-gardens-nairobi': {
     title: 'Mother’s Day Celebration at Cana Gardens Nairobi',
     slug: 'mothers-day-celebration-at-paradise-gardens-nairobi',
-    cover_image: '/img/blog_mothers_day.png',
+    cover_image: '/img/20261008_122937.jpg',
     excerpt: 'Mother’s Day is a time to slow down and appreciate the women who give so much to our families. Celebrate in serene garden luxury.',
     content: 'Mother’s Day Celebration at Cana Gardens is designed to create unforgettable moments. Set against lush green landscapes, refreshing countryside breezes, and elegant garden seating, we offer tailor-made dining and picnic packages to honor mothers and matriarchs in an atmosphere of refined peace.',
     category: 'Celebrations',
@@ -86,7 +86,7 @@ const fallbackPosts: Record<string, any> = {
   'party-events-at-paradise-gardens': {
     title: 'Party Events at Cana Gardens',
     slug: 'party-events-at-paradise-gardens',
-    cover_image: '/img/blog_party_event.png',
+    cover_image: '/img/WhatsApp Image 2026-09-15 at 9.57.15 PM.jpeg',
     excerpt: 'Planning a party in Nairobi starts with one key decision: the venue. Discover why open lawns and ambient lighting create unmatched vibes.',
     content: 'From milestone anniversaries and lavish birthdays to graduation celebrations, hosting your party at Cana Gardens provides unmatched freedom. With ample 400-car secure parking, versatile catering zones, and sunset views, your guests will talk about the experience for years.',
     category: 'Parties',
@@ -97,7 +97,7 @@ const fallbackPosts: Record<string, any> = {
   'old-school-vibe-brunch-nairobi-a-successful-easter-event-at-paradise-gardens': {
     title: 'Old School & Vibe Brunch: A Successful Easter Event at Cana Gardens',
     slug: 'old-school-vibe-brunch-nairobi-a-successful-easter-event-at-paradise-gardens',
-    cover_image: '/img/blog_brunch.png',
+    cover_image: '/img/WhatsApp Image 2026-09-15 at 9.57.14 PM.jpeg',
     excerpt: 'A review of the Old School & Vibe Brunch Event. Easter brought great energy to Nairobi, and Cana Gardens was the destination of choice.',
     content: 'Our Easter Sunday Old School & Vibe Brunch welcomed hundreds of music lovers, families, and brunch enthusiasts. Guests enjoyed live DJ sets, handcrafted barbecues, cocktail lounges, and serene garden chillout zones across our manicured lawns.',
     category: 'Music & Brunch',

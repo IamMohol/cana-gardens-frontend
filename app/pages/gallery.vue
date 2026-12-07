@@ -91,14 +91,21 @@ const { data: apiGallery } = await useFetch<any[]>(`${config.public.apiBase}/gal
 })
 
 const defaultItems = [
-  { id: 1, title: 'Cana Gardens Panorama', category: 'gardens', image_url: 'https://canagardens.co.ke/wp-content/uploads/2022/01/Paradise-Gardens-view.jpeg', caption: 'Lush 1-acre manicured sanctuary' },
-  { id: 2, title: 'Wedding Ceremonies & Mandap', category: 'weddings', image_url: 'https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-Gardens-weddings-events-scaled-pjlia5mw353fr3ks278c0zxa7ce40gqk5pbnwpvzew.jpg', caption: 'Enchanting floral and arch setups' },
-  { id: 3, title: 'Garden Corporate Pavilion', category: 'corporate', image_url: 'https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-Gardens-corporate-events-scaled-pjli9mu4agdpawc33z3sn4o2bmyrqinxf49yb6nuvc.jpg', caption: 'Inspiring outdoor setting for teams' },
-  { id: 4, title: 'Bridal Photoshoot on Lawn', category: 'photoshoot', image_url: 'https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-Gardens-Photo-shoot-events-pjliln7vm8tlniw0z606i3k3kvrm3acgekdb2gurd4.jpg', caption: 'Romantic sunset vistas' },
-  { id: 5, title: 'Family Lawn Picnic', category: 'picnics', image_url: 'https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-Gardens-picnic-events1-pjli9zzuy4vptfsyz4skm1cin15wqa464xer124cg8.jpeg', caption: 'Relaxing outdoor leisure' },
-  { id: 6, title: 'Photoshoot Locations', category: 'gardens', image_url: '/img/photo_shoots.png', caption: 'Beautiful lush backgrounds' },
-  { id: 7, title: 'Evening Reception Glow', category: 'weddings', image_url: 'https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-Gardens-weddings-events1-scaled-pjliaf19zhgaz774jbalpxjw573s5frvizuiphi1oo.jpeg', caption: 'Fairytale ambiance after sunset' },
-  { id: 8, title: 'Garden Event Deck', category: 'gardens', image_url: '/img/events_showers.png', caption: 'Beautiful outdoor setups for events' },
+  { id: 1, title: 'Cana Gardens Panorama', category: 'gardens', image_url: '/img/Oaks_Academy_Field_1.JPG', caption: 'Lush manicured open-air sanctuary' },
+  { id: 2, title: 'Garden Celebration & Red Carpet', category: 'weddings', image_url: '/img/WhatsApp Image 2026-09-15 at 9.56.32 PM.jpeg', caption: 'Festive pagoda tents and red-carpet aisle on the lawn' },
+  { id: 3, title: 'Garden Event Pavilion & Podium', category: 'corporate', image_url: '/img/IMG_0626.JPG', caption: 'Outdoor tented setup with sound and seating for speakers' },
+  { id: 4, title: 'Sunlit Garden Portrait', category: 'photoshoot', image_url: '/img/20261008_122937.jpg', caption: 'Natural golden-hour light beneath the garden canopy' },
+  { id: 5, title: 'Family Dining Under the Tent', category: 'picnics', image_url: '/img/WhatsApp Image 2026-09-15 at 9.57.14 PM.jpeg', caption: 'Guests enjoying warm hospitality and garden dining' },
+  { id: 6, title: 'Tropical Foliage Backdrop', category: 'photoshoot', image_url: '/img/20261008_132900.jpg', caption: 'Lush palm and botanical textures for outdoor shoots' },
+  { id: 7, title: 'Peaked Pagoda Event Tents', category: 'corporate', image_url: '/img/WhatsApp Image 2026-09-15 at 9.57.15 PM.jpeg', caption: 'Spacious green-and-gold draped tents on the main lawn' },
+  { id: 8, title: 'Expansive Green Lawns', category: 'gardens', image_url: '/img/Oaks_Academy_Field_2.JPG', caption: 'Well-manicured grounds surrounded by mature trees' },
+  { id: 9, title: 'Wedding Ceremonies & Receptions', category: 'weddings', image_url: '/img/custom/Image-27.JPG', caption: 'Enchanting outdoor ceremony and reception grounds' },
+  { id: 10, title: 'Outdoor Parties & Gatherings', category: 'picnics', image_url: '/img/custom/Oaks_Academy_Party_Event_2.JPG', caption: 'Memorable group celebrations on the open grounds' },
+  { id: 11, title: 'Serene Garden Grounds', category: 'gardens', image_url: '/img/WhatsApp Image 2026-09-08 at 10.51.24 PM.jpeg', caption: 'Peaceful tree-lined perimeter and lush turf' },
+  { id: 12, title: 'Shaded Tree Canopy & Event Lawn', category: 'gardens', image_url: '/img/IMG_0135.jpg', caption: 'Natural shade overlooking the celebration tents' },
+  { id: 13, title: 'Fresh Morning Dew on the Lawn', category: 'gardens', image_url: '/img/20261008_134821-2.jpg', caption: 'Vibrant green grass across the open grounds' },
+  { id: 14, title: 'Botanical Shrubs & Foliage', category: 'gardens', image_url: '/img/IMG_0129.jpg', caption: 'Lush ornamental greenery throughout the gardens' },
+  { id: 15, title: 'Lush Lawn Close-Up', category: 'photoshoot', image_url: '/img/IMG_0087.jpg', caption: 'Vibrant green turf and natural outdoor textures' },
 ]
 
 const galleryItems = computed(() => {

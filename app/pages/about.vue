@@ -15,7 +15,7 @@
         <div class="grid-2 align-center">
           <div class="story-image-wrap">
             <img 
-              src="/img/garden_view.png" 
+              src="/img/Oaks_Academy_Field_1.JPG" 
               alt="Cana Gardens Countryside Grounds"
               class="rounded-image" 
             />

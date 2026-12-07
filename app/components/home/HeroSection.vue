@@ -309,7 +309,7 @@ const defaultSlides = [
     title: "Lush Manicured Lawns",
     image_url: "/img/custom/Oaks_Academy_Field_1.JPG",
   },
-  // { id: 2, title: 'Countryside View & Floating Deck', image_url: '/img/garden_poster.png' },
+  // { id: 2, title: 'Countryside View & Floating Deck', image_url: '/img/Oaks_Academy_Field_2.JPG' },
   {
     id: 3,
     title: "Wedding Ceremonies & Receptions",

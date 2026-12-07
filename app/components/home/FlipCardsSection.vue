@@ -22,7 +22,7 @@
         <article class="experience-card" style="--card-index: 0">
           <div class="card-media-wrapper">
             <img 
-              src="/img/garden_view.png" 
+              src="/img/WhatsApp Image 2026-09-15 at 9.56.32 PM.jpeg" 
               alt="Outdoor Wedding Grounds at Cana Gardens" 
               class="card-img"
               loading="lazy"

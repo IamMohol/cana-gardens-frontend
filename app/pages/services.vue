@@ -16,7 +16,7 @@
         <div class="service-row">
           <div class="service-media">
             <img 
-              src="https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-Gardens-weddings-events-scaled-pjlia5mw353fr3ks278c0zxa7ce40gqk5pbnwpvzew.jpg" 
+              src="/img/WhatsApp Image 2026-09-15 at 9.56.32 PM.jpeg" 
               alt="Wedding Ceremonies at Cana Gardens" 
             />
           </div>
@@ -42,7 +42,7 @@
         <div class="service-row reverse">
           <div class="service-media">
             <img 
-              src="https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-Gardens-Photo-shoot-events-pjliln7vm8tlniw0z606i3k3kvrm3acgekdb2gurd4.jpg" 
+              src="/img/20261008_122937.jpg" 
               alt="Photoshoots at Cana Gardens" 
             />
           </div>
@@ -68,7 +68,7 @@
         <div class="service-row">
           <div class="service-media">
             <img 
-              src="https://canagardens.co.ke/wp-content/uploads/elementor/thumbs/Paradise-Gardens-corporate-events-scaled-pjli9mu4agdpawc33z3sn4o2bmyrqinxf49yb6nuvc.jpg" 
+              src="/img/IMG_0626.JPG" 
               alt="Corporate Events at Cana Gardens" 
             />
           </div>
@@ -94,7 +94,7 @@
         <div class="service-row reverse">
           <div class="service-media">
             <img 
-              src="/img/photo_shoots.png" 
+              src="/img/WhatsApp Image 2026-09-15 at 9.57.14 PM.jpeg" 
               alt="Activities at Cana Gardens" 
             />
           </div>
@@ -243,11 +243,10 @@ useSeoMeta({
 }
 
 .service-features i {
-  color: var(--color-primary-800);
+  color: var(--color-primary-700);
   font-size: 0.9rem;
 }
 
-/* Dark Mode Overrides */
 html.dark .service-icon-tag {
   color: var(--color-accent-400);
 }
@@ -268,3 +267,4 @@ html.dark .service-features i {
   }
 }
 </style>
+
