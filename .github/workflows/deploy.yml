@@ -39,6 +39,6 @@ jobs:
 
       - name: Sync to Hostinger via Rsync
         run: |
-          rsync -avz --exclude='api-backend' \
-            -e "ssh -p ${{ secrets.SSH_PORT }}" \
+          rsync -avz --partial --exclude='api-backend' \
+            -e "ssh -p ${{ secrets.SSH_PORT }} -o ServerAliveInterval=15 -o ServerAliveCountMax=4" \
             .output/public/ ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:/home/u585677773/domains/canagardens.co.ke/public_html/
